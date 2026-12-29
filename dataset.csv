@@ -1,0 +1,60 @@
+image_name,image_path,label,class_id
+ storage emulated 0 DCIM Camera IMG_20261223_112230.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/ storage emulated 0 DCIM Camera IMG_20261223_112230.jpg,general,0
+ storage emulated 0 DCIM Camera IMG_20261223_112235.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/ storage emulated 0 DCIM Camera IMG_20261223_112235.jpg,general,0
+ storage emulated 0 Pictures 48982165_702.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/ storage emulated 0 Pictures 48982165_702.jpg,general,0
+48982165_702.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/48982165_702.jpg,general,0
+IMG_084a9ff9-6d5e-40e1-ae0b-bedfe05e0ef8.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/IMG_084a9ff9-6d5e-40e1-ae0b-bedfe05e0ef8.jpg,general,0
+IMG_20261205_164618.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/IMG_20261205_164618.jpg,general,0
+IMG_20261205_164719.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/IMG_20261205_164719.jpg,general,0
+IMG_20261223_160949.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/IMG_20261223_160949.jpg,general,0
+IMG_20261223_161026.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/general/IMG_20261223_161026.jpg,general,0
+ storage emulated 0 DCIM Camera IMG_20261223_112015.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/ storage emulated 0 DCIM Camera IMG_20261223_112015.jpg,metal_glass,1
+ storage emulated 0 DCIM Camera IMG_20261223_112019.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/ storage emulated 0 DCIM Camera IMG_20261223_112019.jpg,metal_glass,1
+IMG_0750593c-0dc4-4c1e-8104-9c0cf2b1c1a7.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_0750593c-0dc4-4c1e-8104-9c0cf2b1c1a7.jpg,metal_glass,1
+IMG_20261205_163641.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_20261205_163641.jpg,metal_glass,1
+IMG_20261205_164646.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_20261205_164646.jpg,metal_glass,1
+IMG_20261205_164714.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_20261205_164714.jpg,metal_glass,1
+IMG_20261205_164954.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_20261205_164954.jpg,metal_glass,1
+IMG_e0cce727-316e-4023-99e6-2c45084f7d68.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/metal_glass/IMG_e0cce727-316e-4023-99e6-2c45084f7d68.jpg,metal_glass,1
+IMG_20261205_163652.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261205_163652.jpg,organic,2
+IMG_20261205_164719.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261205_164719.jpg,organic,2
+IMG_20261205_164734.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261205_164734.jpg,organic,2
+IMG_20261205_164820.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261205_164820.jpg,organic,2
+IMG_20261206_130239.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261206_130239.jpg,organic,2
+IMG_20261223_112053.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112053.jpg,organic,2
+IMG_20261223_112056.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112056.jpg,organic,2
+IMG_20261223_112143.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112143.jpg,organic,2
+IMG_20261223_112145.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112145.jpg,organic,2
+IMG_20261223_112147.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112147.jpg,organic,2
+IMG_20261223_112153.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112153.jpg,organic,2
+IMG_20261223_112225.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/organic/IMG_20261223_112225.jpg,organic,2
+ storage emulated 0 DCIM Camera IMG_20261223_112004.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/ storage emulated 0 DCIM Camera IMG_20261223_112004.jpg,paper,3
+IMG_20261205_163805.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261205_163805.jpg,paper,3
+IMG_20261205_164704.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261205_164704.jpg,paper,3
+IMG_20261205_164708.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261205_164708.jpg,paper,3
+IMG_20261205_165606.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261205_165606.jpg,paper,3
+IMG_20261223_111957.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261223_111957.jpg,paper,3
+IMG_20261223_112034.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261223_112034.jpg,paper,3
+IMG_20261223_112239.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261223_112239.jpg,paper,3
+IMG_20261223_112250.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/paper/IMG_20261223_112250.jpg,paper,3
+FB_IMG_1797954806063 (1).jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/FB_IMG_1797954806063 (1).jpg,plastic,4
+FB_IMG_1797954806063.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/FB_IMG_1797954806063.jpg,plastic,4
+IMG_20261205_163455.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261205_163455.jpg,plastic,4
+IMG_20261205_163713.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261205_163713.jpg,plastic,4
+IMG_20261205_164834.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261205_164834.jpg,plastic,4
+IMG_20261205_164842.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261205_164842.jpg,plastic,4
+IMG_20261205_165342.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261205_165342.jpg,plastic,4
+IMG_20261223_112036.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112036.jpg,plastic,4
+IMG_20261223_112041.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112041.jpg,plastic,4
+IMG_20261223_112046.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112046.jpg,plastic,4
+IMG_20261223_112103.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112103.jpg,plastic,4
+IMG_20261223_112105.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112105.jpg,plastic,4
+IMG_20261223_112202.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112202.jpg,plastic,4
+IMG_20261223_112216.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112216.jpg,plastic,4
+IMG_20261223_112241.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112241.jpg,plastic,4
+IMG_20261223_112246.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112246.jpg,plastic,4
+IMG_20261223_112248.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_112248.jpg,plastic,4
+IMG_20261223_160932.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_160932.jpg,plastic,4
+IMG_20261223_160934.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_160934.jpg,plastic,4
+IMG_20261223_160940.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_160940.jpg,plastic,4
+IMG_20261223_160949.jpg,/content/drive/MyDrive/Campus-Waste-Classification/dataset/plastic/IMG_20261223_160949.jpg,plastic,4
